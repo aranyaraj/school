@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Don Bosco School Katihar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 20% 50%, rgba(120, 119, 198, 0.3), transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(138, 43, 226, 0.3), transparent 50%),
+                radial-gradient(circle at 40% 20%, rgba(72, 133, 237, 0.3), transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, rgba(102, 126, 234, 0.95) 0%, rgba(118, 75, 162, 0.95) 100%);
+            backdrop-filter: blur(20px);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .feature-card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+        }
+        
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .stat-card {
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s;
+        }
+        
+        .stat-card:hover::before {
+            left: 100%;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    
+    <div class="relative z-10">
+        
+        <!-- Navigation Header -->
+        <nav class="glass-card sticky top-0 z-50 shadow-xl">
+            <div class="max-w-7xl mx-auto px-6 py-4">
+                <div class="flex items-center justify-between">
+                    <div class="flex items-center">
+                        <img src="https://donboscoschoolkatihar.com/images/Logo.png" alt="Don Bosco School Logo" class="h-20 w-auto object-contain">
+                    </div>
+                    <div class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-700">
+                        <a href="#" class="hover:text-purple-600 transition">Home</a>
+                        <a href="#about" class="text-purple-600">About</a>
+                        <a href="#" class="hover:text-purple-600 transition">Admissions</a>
+                        <a href="#" class="hover:text-purple-600 transition">Contact</a>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <a href="tel:7257944488" class="hidden sm:flex items-center gap-2 bg-gradient-to-r from-purple-600 to-indigo-600 text-white px-4 py-2 rounded-full text-sm font-semibold hover:shadow-lg transition">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                                <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                            </svg>
+                            Call Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="hero-section py-20 px-6 text-white fade-in">
+            <div class="max-w-7xl mx-auto">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="flex-1">
+                        <div class="inline-block bg-white/20 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                            ✨ ICSE & ISC Affiliated - School Code: BI 036
+                        </div>
+                        <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">About Don Bosco School</h1>
+                        <p class="text-xl mb-4 text-white/90 leading-relaxed">Katihar, Bihar</p>
+                        <p class="text-lg text-white/80 italic mb-8">"With Don Bosco and the Young at Risk"</p>
+                        <div class="flex flex-wrap gap-4">
+                            <a href="#contact" class="bg-white text-purple-600 px-8 py-4 rounded-full font-bold hover:shadow-2xl transition transform hover:scale-105">
+                                Get in Touch
+                            </a>
+                            <a href="#admissions" class="bg-white/20 backdrop-blur-sm border-2 border-white text-white px-8 py-4 rounded-full font-bold hover:bg-white hover:text-purple-600 transition">
+                                Admissions Open
+                            </a>
+                        </div>
+                    </div>
+                    <div class="flex-1 floating">
+                        <div class="bg-white/10 backdrop-blur-lg rounded-3xl p-12 border border-white/20">
+                            <img src="https://donboscoschoolkatihar.com/images/Logo.png" alt="School Logo" class="w-full h-auto mx-auto object-contain">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Stats -->
+        <section class="py-16 px-6 -mt-10 relative z-10">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <div class="stat-card glass-card rounded-3xl p-6 text-center feature-card">
+                        <div class="text-4xl mb-3">🎓</div>
+                        <h3 class="text-3xl font-bold gradient-text mb-2">ICSE</h3>
+                        <p class="text-sm text-gray-600">Affiliated to CISCE</p>
+                    </div>
+                    <div class="stat-card glass-card rounded-3xl p-6 text-center feature-card">
+                        <div class="text-4xl mb-3">👨‍🏫</div>
+                        <h3 class="text-3xl font-bold gradient-text mb-2">Expert</h3>
+                        <p class="text-sm text-gray-600">Faculty Members</p>
+                    </div>
+                    <div class="stat-card glass-card rounded-3xl p-6 text-center feature-card">
+                        <div class="text-4xl mb-3">🏫</div>
+                        <h3 class="text-3xl font-bold gradient-text mb-2">Modern</h3>
+                        <p class="text-sm text-gray-600">Infrastructure</p>
+                    </div>
+                    <div class="stat-card glass-card rounded-3xl p-6 text-center feature-card">
+                        <div class="text-4xl mb-3">⭐</div>
+                        <h3 class="text-3xl font-bold gradient-text mb-2">Quality</h3>
+                        <p class="text-sm text-gray-600">Education</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Content -->
+        <section id="about" class="py-16 px-6">
+            <div class="max-w-7xl mx-auto">
+                
+                <!-- Mission & Vision -->
+                <div class="glass-card rounded-3xl p-10 mb-8 feature-card">
+                    <div class="text-center mb-12">
+                        <h2 class="text-4xl font-bold gradient-text mb-4">Our Mission & Vision</h2>
+                        <div class="w-24 h-1 bg-gradient-to-r from-purple-600 to-indigo-600 mx-auto rounded-full"></div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-3xl p-8">
+                            <div class="text-5xl mb-4">🎯</div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Mission</h3>
+                            <p class="text-gray-600 leading-relaxed">
+                                To provide quality education rooted in the values of St. John Bosco, fostering holistic 
+                                development of students through academic excellence, moral values, and social responsibility.
+                            </p>
+                        </div>
+                        
+                        <div class="bg-gradient-to-br from-pink-50 to-purple-50 rounded-3xl p-8">
+                            <div class="text-5xl mb-4">🌟</div>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Vision</h3>
+                            <p class="text-gray-600 leading-relaxed">
+                                To be a center of excellence in education, empowering young minds to become responsible 
+                                citizens who contribute positively to society with integrity, compassion, and leadership.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About School -->
+                <div class="glass-card rounded-3xl p-10 mb-8 feature-card">
+                    <div class="flex items-start gap-6">
+                        <div class="text-6xl">📚</div>
+                        <div>
+                            <h2 class="text-3xl font-bold gradient-text mb-6">About Our School</h2>
+                            <div class="space-y-4 text-gray-600 leading-relaxed">
+                                <p>
+                                    <strong class="text-gray-800">Don Bosco School, Katihar</strong> is an unaided, Minority Christian (Catholic) 
+                                    School for boys and girls established and administered by the <strong class="text-gray-800">Salesians of Don Bosco 
+                                    (Northern India)</strong>. As a minority institution belonging to the Catholic Church, we are committed to 
+                                    providing inclusive and value-based education.
+                                </p>
+                                <p>
+                                    The school is affiliated to <strong class="text-gray-800">CISCE (Council for the Indian School Certificate Examinations)</strong>, 
+                                    New Delhi, offering both ICSE and ISC curriculum with <strong class="text-gray-800">School Code: BI 036</strong>.
+                                </p>
+                                <p>
+                                    We follow the ICSE pattern of curriculum, preparing students for the Indian Certificate of Secondary 
+                                    Examination in subjects including English, Hindi, Mathematics, Science, Social Studies, Computer Application, 
+                                    and SUPW (Socially Useful Productive Work).
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Key Features -->
+                <div class="grid md:grid-cols-3 gap-6 mb-8">
+                    <div class="glass-card rounded-3xl p-8 feature-card">
+                        <div class="bg-gradient-to-br from-purple-100 to-indigo-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Academic Excellence</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            ICSE curriculum with focus on comprehensive learning and critical thinking skills.
+                        </p>
+                    </div>
+
+                    <div class="glass-card rounded-3xl p-8 feature-card">
+                        <div class="bg-gradient-to-br from-pink-100 to-red-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Value Education</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Following the spirit of St. John Bosco with focus on moral and ethical values.
+                        </p>
+                    </div>
+
+                    <div class="glass-card rounded-3xl p-8 feature-card">
+                        <div class="bg-gradient-to-br from-blue-100 to-cyan-100 w-16 h-16 rounded-2xl flex items-center justify-center mb-4">
+                            <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-3">Holistic Development</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">
+                            Focus on sports, arts, culture, and personality development alongside academics.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16 px-6 bg-gradient-to-br from-purple-900/10 to-indigo-900/10">
+            <div class="max-w-7xl mx-auto">
+                <div class="glass-card rounded-3xl p-10">
+                    <div class="text-center mb-8">
+                        <h2 class="text-4xl font-bold gradient-text mb-4">Get In Touch</h2>
+                        <p class="text-gray-600">We'd love to hear from you. Reach out to us today!</p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <a href="tel:7257944488" class="bg-gradient-to-br from-purple-50 to-indigo-50 rounded-2xl p-6 text-center hover:shadow-xl transition group">
+                            <div class="bg-gradient-to-br from-purple-600 to-indigo-600 w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition">
+                                <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-bold text-gray-800 mb-2">Phone</h3>
+                            <p class="text-sm text-gray-600">7257944488</p>
+                        </a>
+
+                        <a href="mailto:donboscokatihar@gmail.com" class="bg-gradient-to-br from-pink-50 to-red-50 rounded-2xl p-6 text-center hover:shadow-xl transition group">
+                            <div class="bg-gradient-to-br from-pink-600 to-red-600 w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition">
+                                <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/>
+                                    <path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-bold text-gray-800 mb-2">Email</h3>
+                            <p class="text-sm text-gray-600">donboscokatihar@gmail.com</p>
+                        </a>
+
+                        <div class="bg-gradient-to-br from-blue-50 to-cyan-50 rounded-2xl p-6 text-center">
+                            <div class="bg-gradient-to-br from-blue-600 to-cyan-600 w-14 h-14 rounded-full flex items-center justify-center mx-auto mb-4">
+                                <svg class="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+                                </svg>
+                            </div>
+                            <h3 class="font-bold text-gray-800 mb-2">Location</h3>
+                            <p class="text-sm text-gray-600">Katihar, Bihar - 854105</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="py-12 px-6">
+            <div class="max-w-7xl mx-auto">
+                <div class="glass-card rounded-3xl p-8 text-center" style="background: linear-gradient(135deg, rgba(102, 126, 234, 0.95) 0%, rgba(118, 75, 162, 0.95) 100%);">
+                    <div class="flex justify-center mb-6">
+                        <img src="https://donboscoschoolkatihar.com/images/Logo.png" alt="Logo" class="h-24 w-auto object-contain">
+                    </div>
+                    <h3 class="text-2xl font-bold text-white mb-2">Don Bosco School, Katihar</h3>
+                    <p class="text-white/90 mb-6">Affiliated to CISCE (ICSE & ISC) | School Code: BI 036</p>
+                    <div class="flex justify-center gap-6 text-sm text-white/80 mb-6">
+                        <a href="#" class="hover:text-white transition">Terms of Service</a>
+                        <span>|</span>
+                        <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                        <span>|</span>
+                        <a href="#" class="hover:text-white transition">Refund Policy</a>
+                    </div>
+                    <p class="text-white/70 text-sm mb-2">© 2025 Don Bosco School, Katihar. All Rights Reserved.</p>
+                    <p class="text-white/60 text-xs mb-4">Designed & Developed by 
+                        <button onclick="showCode()" class="text-yellow-300 hover:text-yellow-200 font-semibold underline transition">
+                            Aranya Raj
+                        </button>
+                    </p>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Password Modal -->
+    <div id="passwordModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
+        <div class="glass-card rounded-3xl max-w-md w-full">
+            <div class="bg-gradient-to-r from-purple-600 to-indigo-600 p-6 rounded-t-3xl">
+                <h3 class="text-2xl font-bold text-white text-center">🔒 Access Protected</h3>
+            </div>
+            <div class="p-8">
+                <p class="text-gray-600 text-center mb-6">Enter password to view source code</p>
+                <input 
+                    type="password" 
+                    id="passwordInput" 
+                    placeholder="Enter password..." 
+                    class="w-full px-6 py-4 rounded-2xl border-2 border-purple-200 focus:border-purple-500 focus:outline-none text-center font-mono text-lg"
+                    onkeypress="if(event.key === 'Enter') checkPassword()"
+                >
+                <div class="flex gap-3 mt-6">
+                    <button onclick="closePasswordModal()" class="flex-1 bg-gray-200 hover:bg-gray-300 text-gray-700 font-semibold py-3 rounded-2xl transition">
+                        Cancel
+                    </button>
+                    <button onclick="checkPassword()" class="flex-1 bg-gradient-to-r from-purple-600 to-indigo-600 hover:shadow-lg text-white font-semibold py-3 rounded-2xl transition">
+                        Submit
+                    </button>
+                </div>
+                <p id="errorMessage" class="text-red-500 text-sm text-center mt-4 hidden">❌ Incorrect password!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Code Modal -->
+    <div id="codeModal" class="fixed inset-0 bg-black/50 backdrop-blur-sm hidden items-center justify-center z-50 p-4">
+        <div class="glass-card rounded-3xl max-w-4xl w-full max-h-[90vh] overflow-hidden">
+            <div class="bg-gradient-to-r from-purple-600 to-indigo-600 p-6 flex items-center justify-between">
+                <h3 class="text-2xl font-bold text-white">Website Source Code</h3>
+                <button onclick="closeCode()" class="text-white hover:text-gray-200 transition">
+                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="p-6 overflow-y-auto max-h-[70vh]">
+                <div class="bg-gray-900 rounded-2xl p-6 overflow-x-auto">
+                    <pre class="text-green-400 text-xs font-mono" id="sourceCode"></pre>
+                </div>
+            </div>
+            <div class="p-6 bg-gray-50 flex justify-between items-center">
+                <p class="text-sm text-gray-600">💡 Tip: You can copy this code for reference</p>
+                <button onclick="copyCode()" class="bg-gradient-to-r from-purple-600 to-indigo-600 text-white px-6 py-2 rounded-full font-semibold hover:shadow-lg transition">
+                    Copy Code
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showCode() {
+            document.getElementById('passwordModal').classList.remove('hidden');
+            document.getElementById('passwordModal').classList.add('flex');
+            document.getElementById('passwordInput').value = '';
+            document.getElementById('errorMessage').classList.add('hidden');
+            setTimeout(() => {
+                document.getElementById('passwordInput').focus();
+            }, 100);
+        }
+
+        function closePasswordModal() {
+            document.getElementById('passwordModal').classList.add('hidden');
+            document.getElementById('passwordModal').classList.remove('flex');
+            document.getElementById('passwordInput').value = '';
+            document.getElementById('errorMessage').classList.add('hidden');
+        }
+
+        function checkPassword() {
+            const password = document.getElementById('passwordInput').value;
+            
+            if (password === "paymefirst") {
+                closePasswordModal();
+                // Get the entire HTML source
+                const sourceCode = document.documentElement.outerHTML;
+                document.getElementById('sourceCode').textContent = sourceCode;
+                document.getElementById('codeModal').classList.remove('hidden');
+                document.getElementById('codeModal').classList.add('flex');
+            } else {
+                document.getElementById('errorMessage').classList.remove('hidden');
+                document.getElementById('passwordInput').value = '';
+                document.getElementById('passwordInput').focus();
+            }
+        }
+
+        function closeCode() {
+            document.getElementById('codeModal').classList.add('hidden');
+            document.getElementById('codeModal').classList.remove('flex');
+        }
+
+        function copyCode() {
+            const code = document.getElementById('sourceCode').textContent;
+            navigator.clipboard.writeText(code).then(() => {
+                alert("✅ Code copied to clipboard!");
+            }).catch(() => {
+                alert("❌ Failed to copy code. Please select and copy manually.");
+            });
+        }
+
+        // Close modals on escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closePasswordModal();
+                closeCode();
+            }
+        });
+
+        // Close modals on background click
+        document.getElementById('passwordModal').addEventListener('click', (e) => {
+            if (e.target.id === 'passwordModal') {
+                closePasswordModal();
+            }
+        });
+
+        document.getElementById('codeModal').addEventListener('click', (e) => {
+            if (e.target.id === 'codeModal') {
+                closeCode();
+            }
+        });
+    </script>
+
+</body>
+</html>
